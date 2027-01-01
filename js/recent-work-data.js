@@ -20,70 +20,24 @@
 		supportedTypes: ['month', 'half-year', 'year'],
 		entries: [
 			{
-				id: '2026-08',
-				type: 'month',
+				id: '2026',
+				type: 'year',
 				year: 2026,
-				month: 8,
-				label: 'August 2026',
+				label: '2026',
 				points: [
+					'Completed The Ember Deck V1 hardware chapter and advanced its software through v2, adding supervised services, multi-display playback, diagnostics, unattended Plex sign-in and resilient LED hardware handling.',
 					'Reached the Desktop Shrine 2.0 Alpha milestone with revised lighting controls, live configuration and a new desktop settings and Quick Access experience.',
-					'Advanced Noctaxis camera field-of-view planning and terrain-aware visibility, with environmental overlays and clearer planner feedback.',
-					'Refreshed this portfolio, the GitHub profile and project documentation with clearer project curation, local imagery and updated public context.'
+					'Advanced Noctaxis from camera and terrain-aware planning into a public pre-alpha, including environmental overlays, clearer planner feedback and a measured performance pass.',
+					'Developed FoxDash from an ambient display experiment into a sensor-driven dashboard and lighting system, including linked backlight control and calibrated efficiency visualisation.',
+					'Created XTU Remote as an unofficial Windows Wi-Fi camera control tool with shared GUI/CLI camera communication, native capture modes, media downloads and local integrity checks.'
 				],
-				projectIds: ['desktop-shrine', 'noctaxis'],
+				projectIds: ['ember-deck', 'desktop-shrine', 'noctaxis'],
 				links: [
-					{
-						label: 'Desktop Shrine source',
-						url: 'https://github.com/CallyyllaC/Desktop-Shrine'
-					},
-					{
-						label: 'Portfolio source',
-						url: 'https://github.com/CallyyllaC/CallyyllaC.github.io'
-					}
-				]
-			},
-			{
-				id: '2026-07',
-				type: 'month',
-				year: 2026,
-				month: 7,
-				label: 'July 2026',
-				points: [
-					'Completed The Ember Deck V1 after roughly nine months of hardware and software work, finishing the restored media console, physical controls, dual displays, 2.1 audio system and serviceable internal wiring.',
-					'Refined its playback routing, process supervision, status indicators and album-art-driven RGBW visualisation into a coherent finished system.',
-					'Began Fox Shrine, an ambient Windows display and lighting experiment that evolved into Desktop Shrine.'
-				],
-				projectIds: ['ember-deck', 'desktop-shrine'],
-				links: [
-					{
-						label: 'The Ember Deck source',
-						url: 'https://github.com/CallyyllaC/The-Ember-Deck'
-					},
-					{
-						label: 'Desktop Shrine source',
-						url: 'https://github.com/CallyyllaC/Desktop-Shrine'
-					}
-				]
-			},
-			{
-				id: '2026-h1',
-				type: 'half-year',
-				year: 2026,
-				half: 1,
-				label: 'Early 2026',
-				points: [
-					'Reworked The Ember Deck from a working Raspberry Pi media prototype into a modular system with supervised worker processes, shared state, health monitoring and automatic recovery.',
-					'Developed its multi-display interface, playback routing, physical-control integration and diagnostics around media metadata, lyrics, system state, audio visualisation and process heartbeats.',
-					'Built a Raspberry Pi car telemetry prototype around OBD data and a connected dashboard display, moving from Bluetooth experimentation to a wired USB adapter for more dependable long-term logging.',
-					'Prototyped a compact Pi Zero 2 dashboard enclosure and mounting arrangement, iterating after the first resin case proved too deep, cracked and too heavy when fitted with a Pi 3.',
-					'Defined a conservative in-car power and cabling approach using an existing 12 V USB supply, separate from the dashcam, with the eventual aim of integrating a cloned Diagbox interface.'
-				],
-				projectIds: ['ember-deck'],
-				links: [
-					{
-						label: 'The Ember Deck source',
-						url: 'https://github.com/CallyyllaC/The-Ember-Deck'
-					}
+					{ label: 'The Ember Deck source', url: 'https://github.com/CallyyllaC/The-Ember-Deck' },
+					{ label: 'Desktop Shrine source', url: 'https://github.com/CallyyllaC/Desktop-Shrine' },
+					{ label: 'Noctaxis source', url: 'https://github.com/CallyyllaC/Noctaxis' },
+					{ label: 'FoxDash source', url: 'https://github.com/CallyyllaC/FoxDash' },
+					{ label: 'XTU Remote source', url: 'https://github.com/CallyyllaC/XTU-Remote' }
 				]
 			},
 			{
